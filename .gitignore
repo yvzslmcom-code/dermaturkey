@@ -1,0 +1,18 @@
+# Dependencies & build
+hekim/node_modules/
+hekim/.next/
+hekim/out/
+hekim/.firebase/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE / tools
+.claude/
+*.log
+.DS_Store
+
+# Firebase / Vercel
+.vercel
